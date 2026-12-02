@@ -34,6 +34,7 @@ export const projects: Project[] = [
     },
     tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'shadcn/ui'],
     repo: 'https://github.com/MontheranNabulsi/movieCorn',
+    demo: 'https://montherannabulsi.github.io/movieCorn/',
     icon: 'film',
     highlight: { en: 'React + TypeScript', tr: 'React + TypeScript' },
   },
