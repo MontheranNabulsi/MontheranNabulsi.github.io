@@ -22,6 +22,8 @@ export const projects: Project[] = [
     tags: ['Angular', 'TypeScript', 'Tailwind CSS', 'i18n', 'SEO'],
     repo: 'https://github.com/MontheranNabulsi/MontheranNabulsi.github.io',
     icon: 'monitor',
+    // Measured with Lighthouse on the production build (mobile): performance 94, accessibility 100, best practices 100, SEO 100.
+    highlight: { en: 'Lighthouse: 94 · 100 · 100 · 100', tr: 'Lighthouse: 94 · 100 · 100 · 100' },
   },
   {
     id: 'moviecorn',

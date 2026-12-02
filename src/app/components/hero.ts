@@ -59,7 +59,7 @@ import { Reveal } from './reveal';
         <div class="flex flex-col items-center gap-10" reveal="2">
           <div class="portrait" aria-hidden="false">
             <span class="portrait-dash" aria-hidden="true"></span>
-            <img src="profile.webp" width="640" height="640" [alt]="t.hero.portraitAlt" fetchpriority="high" decoding="async" />
+            <img src="profile-360.webp" srcset="profile-360.webp 360w, profile.webp 640w" sizes="(min-width: 640px) 272px, 240px" width="640" height="640" [alt]="t.hero.portraitAlt" fetchpriority="high" decoding="async" />
           </div>
 
           <div class="code-card w-full max-w-md" role="img" [attr.aria-label]="'monther.ts'">

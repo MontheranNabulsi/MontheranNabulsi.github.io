@@ -13,7 +13,7 @@ const IDS = ['home', 'about', 'skills', 'projects', 'experience', 'contact'] as 
     @let t = i18n.t();
     <header class="fixed inset-x-0 top-0 z-50 border-b border-line bg-page/80 backdrop-blur-md">
       <div class="container-x flex h-16 items-center justify-between">
-        <a href="#home" class="font-display text-2xl font-extrabold tracking-tight text-accent" aria-label="Monther Nabulsi">MN<span class="text-peach">.</span></a>
+        <a href="#home" class="font-display text-2xl font-extrabold tracking-tight text-accent" aria-label="MN. Monther Nabulsi">MN<span class="text-peach">.</span></a>
 
         <nav class="hidden md:block" [attr.aria-label]="t.nav.main">
           <ul class="flex items-center gap-1 lg:gap-3">
