@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://montheranabulsi.github.io/sitemap.xml
+Sitemap: https://montherannabulsi.github.io/sitemap.xml

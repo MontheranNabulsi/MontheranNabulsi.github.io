@@ -9,7 +9,7 @@ export const profile = {
   showPhone: true,
   github: 'https://github.com/MontheranNabulsi',
   linkedin: 'https://www.linkedin.com/in/montherannabulsi/',
-  siteUrl: 'https://montheranabulsi.github.io',
+  siteUrl: 'https://montherannabulsi.github.io',
   /** Set to true only when public/cv.pdf exists. */
   hasCv: false,
   roles: [
