@@ -24,7 +24,7 @@ export const tr: Dict = {
   contact: {
     eyebrow: 'BİRLİKTE ÇALIŞALIM', title: 'İletişim',
     intro: 'Yeni fırsatlara açığım. Aşağıdaki kanallardan bana ulaşabilirsiniz.',
-    email: 'E-posta', phone: 'Telefon', location: 'Konum', findMe: 'Beni burada bulun', findMeText: 'Sosyal profillerimden bağlantı kurun veya kodlarıma GitHub\'da göz atın.',
+    email: 'E-posta', location: 'Konum', findMe: 'Beni burada bulun', findMeText: 'Sosyal profillerimden bağlantı kurun veya kodlarıma GitHub\'da göz atın.',
   },
   footer: { made: 'Monther Nabulsi tarafından ❤️ ile yapıldı', rights: '© 2026 Tüm hakları saklıdır.', top: 'Başa dön' },
   progress: 'Kaydırma ilerlemesi',

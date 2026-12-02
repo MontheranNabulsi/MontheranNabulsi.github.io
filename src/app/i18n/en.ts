@@ -22,7 +22,7 @@ export const en = {
   contact: {
     eyebrow: "LET'S WORK TOGETHER", title: 'Contact',
     intro: "I'm open to new opportunities. Feel free to reach out through any of the channels below.",
-    email: 'Email', phone: 'Phone', location: 'Location', findMe: 'Find me on', findMeText: 'Connect on social profiles or look at my code on GitHub.',
+    email: 'Email', location: 'Location', findMe: 'Find me on', findMeText: 'Connect on social profiles or look at my code on GitHub.',
   },
   footer: { made: 'Made with ❤️ by Monther Nabulsi', rights: '© 2026 All rights reserved.', top: 'Back to top' },
   progress: 'Scroll progress',

@@ -24,12 +24,6 @@ import { Reveal } from './reveal';
               <span class="tile"><app-icon name="mail" [size]="20" /></span>
               <div class="min-w-0"><p class="font-mono text-xs tracking-widest text-muted uppercase">{{ t.contact.email }}</p><a class="break-all hover:text-accent" [href]="'mailto:' + p.email">{{ p.email }}</a></div>
             </li>
-            @if (p.showPhone) {
-              <li class="flex items-center gap-4">
-                <span class="tile"><app-icon name="phone" [size]="20" /></span>
-                <div><p class="font-mono text-xs tracking-widest text-muted uppercase">{{ t.contact.phone }}</p><a class="hover:text-accent" [href]="'tel:' + phoneHref">{{ p.phone }}</a></div>
-              </li>
-            }
             <li class="flex items-center gap-4">
               <span class="tile"><app-icon name="map-pin" [size]="20" /></span>
               <div><p class="font-mono text-xs tracking-widest text-muted uppercase">{{ t.contact.location }}</p><p>{{ i18n.l(p.location) }}</p></div>
@@ -52,5 +46,4 @@ import { Reveal } from './reveal';
 export class Contact {
   protected i18n = inject(I18nService);
   protected p = profile;
-  protected phoneHref = profile.phone.replace(/\s/g, '');
 }

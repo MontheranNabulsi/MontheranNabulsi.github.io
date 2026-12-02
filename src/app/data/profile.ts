@@ -5,8 +5,6 @@ export const profile = {
   firstName: 'Monther',
   lastName: 'Nabulsi',
   email: 'm.nabulsi00@gmail.com',
-  phone: '+90 552 850 31 80',
-  showPhone: true,
   github: 'https://github.com/MontheranNabulsi',
   linkedin: 'https://www.linkedin.com/in/montherannabulsi/',
   siteUrl: 'https://montherannabulsi.github.io',
