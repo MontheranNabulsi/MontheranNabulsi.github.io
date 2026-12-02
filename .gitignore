@@ -1,0 +1,20 @@
+# Kit files (private, never committed)
+CLAUDE.md
+.claude/
+kit/
+reference/
+assets-in/
+qa/
+DECISIONS.md
+START_HERE.md
+
+# Build and tooling
+node_modules/
+dist/
+.angular/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <title>Monther Nabulsi | Software Developer, Front-End Focus</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Monther Nabulsi, a software developer in Ankara building responsive, user-friendly web interfaces and scalable applications with Angular, React and Tailwind CSS.">
+  <meta name="author" content="Monther Nabulsi">
+  <meta name="theme-color" content="#111827">
+  <link rel="canonical" href="https://montheranabulsi.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon-192.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" as="image" href="profile.webp" type="image/webp" fetchpriority="high">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Monther Nabulsi">
+  <meta property="og:url" content="https://montheranabulsi.github.io/">
+  <meta property="og:title" content="Monther Nabulsi | Software Developer, Front-End Focus">
+  <meta property="og:description" content="Portfolio of Monther Nabulsi, a software developer in Ankara building responsive, user-friendly web interfaces and scalable applications with Angular, React and Tailwind CSS.">
+  <meta property="og:image" content="https://montheranabulsi.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Monther Nabulsi, Software Developer">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Monther Nabulsi | Software Developer, Front-End Focus">
+  <meta name="twitter:description" content="Portfolio of Monther Nabulsi, a software developer in Ankara building responsive, user-friendly web interfaces and scalable applications with Angular, React and Tailwind CSS.">
+  <meta name="twitter:image" content="https://montheranabulsi.github.io/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Monther Nabulsi",
+    "url": "https://montheranabulsi.github.io/",
+    "image": "https://montheranabulsi.github.io/profile.webp",
+    "jobTitle": "Software Developer",
+    "email": "mailto:m.nabulsi00@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Ankara", "addressCountry": "TR" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Ankara University" },
+    "knowsLanguage": ["ar", "en", "tr"],
+    "knowsAbout": ["HTML5", "CSS3", "JavaScript", "TypeScript", "Tailwind CSS", "Angular", "React", "Node.js"],
+    "sameAs": ["https://github.com/MontheranNabulsi", "https://www.linkedin.com/in/montherannabulsi/"]
+  }
+  </script>
+  <script>
+    // Apply the saved or system theme before first paint (avoids a flash).
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('lang') === 'tr' || (!localStorage.getItem('lang') && (navigator.language || '').toLowerCase().indexOf('tr') === 0)) document.documentElement.lang = 'tr';
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>
